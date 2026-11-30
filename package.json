@@ -1,0 +1,10 @@
+{
+  "name": "medbox-velxio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-vlx.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

@@ -1,0 +1,11 @@
+item,quantity,unit_price_usd,line_total_usd,source,notes
+DFRobot FireBeetle 2 ESP32-C6 (DFR1075),1,6.90,6.90,DFRobot eligible prize catalog,Main controller
+Gravity OLED Display 0.96 inch,1,14.90,14.90,DFRobot eligible prize catalog,128x64 I2C display
+DS3231 RTC module,1,10.90,10.90,DFRobot eligible prize catalog,Battery-backed real-time clock
+microSD card module,1,5.20,5.20,DFRobot eligible prize catalog,SPI storage
+Grove active buzzer,1,1.90,1.90,DFRobot eligible prize catalog,2.3 kHz active alarm
+Grove vibration motor,1,2.50,2.50,DFRobot eligible prize catalog,Haptic notification
+Gravity digital push button (DFR0029),1,1.70,1.70,DFRobot eligible prize catalog,Large dose confirmation button
+Breadboard and jumper wires,1,0.00,0.00,Basic components,Provided with prize parts
+microSD card,1,0.00,0.00,Basic components,FAT32
+TOTAL,,,44.00,,Within the $100 prize-parts limit
